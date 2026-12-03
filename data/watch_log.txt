@@ -164,3 +164,5 @@
 2026-12-01 05:34 Estimates for 2026-12-01: 9 cases; Rc 0.13 (0.04-0.51); incubation 13.3 days; P(outbreak over) 0.97, 0.95 on 2026-12-01, 0.99 on 2026-12-18
 2026-12-02 01:17 Pass complete: 0 relevant report(s), 0 case(s) added, 0 held, 0 outcome update(s); live line list holds 9 cases; 0 report(s) awaiting review
 2026-12-02 01:17 Estimates for 2026-12-02: 9 cases; Rc 0.13 (0.04-0.51); incubation 13.3 days; P(outbreak over) 0.97, 0.95 on 2026-12-02, 0.99 on 2026-12-18
+2026-12-03 01:39 Pass complete: 0 relevant report(s), 0 case(s) added, 0 held, 0 outcome update(s); live line list holds 9 cases; 0 report(s) awaiting review
+2026-12-03 01:39 Estimates for 2026-12-03: 9 cases; Rc 0.13 (0.04-0.51); incubation 13.3 days; P(outbreak over) 0.97, 0.95 on 2026-12-03, 0.99 on 2026-12-18
