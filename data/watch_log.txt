@@ -207,3 +207,6 @@
 2026-12-08 09:55 UKHSA outbreaks under monitoring: extraction failed for https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026 (AuthenticationError: 401 invalid x-api-key (request_id: req_011Chp4HziSvaPLHXFu4hzKh, path: /v1/messa)
 2026-12-08 09:55 Pass complete: 0 relevant report(s), 0 case(s) added, 0 held, 0 outcome update(s); live line list holds 9 cases; 0 report(s) awaiting review
 2026-12-08 09:55 Estimates for 2026-12-08: 9 cases; Rc 0.13 (0.04-0.51); incubation 13.3 days; P(outbreak over) 0.98, 0.95 on 2026-12-08, 0.99 on 2026-12-18
+2026-12-08 23:08 WHO Disease Outbreak News: extraction failed for https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON632 (AuthenticationError: 401 invalid x-api-key (request_id: req_011Chq6jaMwr5Ai5io1x257P, path: /v1/messa)
+2026-12-08 23:09 UKHSA outbreaks under monitoring: extraction failed for https://www.gov.uk/government/publications/outbreaks-under-monitoring-in-2026/outbreaks-under-monitoring-week-48-week-ending-29-november-2026 (AuthenticationError: 401 invalid x-api-key (request_id: req_011Chq6sRhWz6PfvXZ4szjmr, path: /v1/messa)
+2026-12-08 23:09 Pass complete: 0 relevant report(s), 0 case(s) added, 0 held, 0 outcome update(s); live line list holds 9 cases; 0 report(s) awaiting review
