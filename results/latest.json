@@ -1,6 +1,6 @@
 {
- "cutoff": "2026-12-18",
- "day": 76,
+ "cutoff": "2026-12-19",
+ "day": 77,
  "cases": 9,
  "secondary_household": 4,
  "secondary_healthcare": 4,
@@ -24,13 +24,12 @@
  "rhat_max": 1.002,
  "contact_alerts": 0,
  "last_onset": "2026-10-18",
- "days_since_last_onset": 61,
+ "days_since_last_onset": 62,
  "P_over_today": 0.991,
  "P_over_at_42_days": null,
- "date_P_over_095": "2026-12-18",
- "date_P_over_099": "2026-12-18",
+ "date_P_over_095": "2026-12-19",
+ "date_P_over_099": "2026-12-19",
  "curve_days": [
-  61,
   62,
   63,
   64,
@@ -62,7 +61,6 @@
   90
  ],
  "curve_p": [
-  0.9905,
   0.9908,
   0.992,
   0.9925,
